@@ -1,84 +1,77 @@
 # Case No. 473
 
-**Case No. 473** (`CaseN473`) is a **first-person, story-driven puzzle game** made with **Unity**. The central mechanic is switching between **3D and 2D perspectives** to navigate environments, rethink obstacles, and solve increasingly complex test chambers.
+**Unity 2022.3 · C# · 3D/2D Perspective Switching · Puzzle Systems · Localization**
 
-The game combines dimensional puzzles with exploration, collectible evidence, and a mystery set inside an underground research facility.
+**Case No. 473** (`CaseN473`) is a first-person puzzle and investigation game made in Unity. Its main engineering challenge is a custom mechanic that lets the player **switch between 3D exploration and side-dependent 2D movement**, changing how the environment can be traversed. The project combines this mechanic with reusable puzzle interactions, an inventory, serialized save data, and a bilingual narrative system.
 
-## Story
+## Technical highlights
 
-In **2034**, Detective **Franko** investigates **Case No. 473** at the underground **Dnipro** research complex. The facility has been studying a mysterious green, cube-shaped **Artifact** and a device known as **Prototype No. 65**, which can manipulate the way space is perceived and traversed.
+- **Dimension-switching mechanic:** choose a 2D viewing direction by targeting designated surfaces, then transition between a 3D camera and a side-specific 2D camera.
+- **Dimension-dependent movement and collisions:** player movement is constrained according to the selected 2D side; particular surfaces behave differently in 2D and 3D.
+- **Modular environmental puzzles:** doors controlled by buttons, pressure plates, levers, movable platforms, fuse/capsule slots, and collectible access items.
+- **Persistent game state:** JSON serialization of player state, scene progress, inventory, and interactive puzzle objects, with manual saves, autosave, and quick save/load.
+- **Localized narrative and UI:** English/Ukrainian string tables, localizable item descriptions, and localized voice recordings.
+- **Configurable player experience:** rebinding, sensitivity and volume settings, in-game instructions, and video walkthroughs stored using Git LFS.
 
-When sabotage strikes the complex, communication with the surface is cut off. Franko is exposed to a substance that causes memory loss, leaving him to reconstruct his investigation while navigating the facility's testing chambers. Notes and audio recordings reveal information about the staff, the Artifact, and a criminal organization known as **“The Enemies.”**
+## Architecture and implementation
 
-To escape, the detective must overcome the experiments, restore contact with the surface, and determine who is responsible. **Pay attention to the evidence: the final decision matters.**
+### Switching between 3D and 2D
 
-*This synopsis avoids revealing the solution to the mystery.*
+The central system involves several collaborating C# components:
 
-## Core mechanic: 3D ↔ 2D
-
-The environment can be approached in three dimensions or viewed from a selected two-dimensional side. A tool connected with the Artifact lets you choose a wall as the viewing direction and change perspective when the switch is available.
-
-- **Choose a side:** in 3D, aim at a designated yellow wall and shoot to select a 2D viewpoint. The chosen wall is highlighted.
-- **Shift dimensions:** switch between 3D exploration and the selected 2D view.
-- **Use perspective to solve puzzles:** some surfaces become passable or solid depending on the active dimension and camera direction.
-- **Combine perspectives:** movement, objects, and platform layouts create different possibilities in 2D and 3D.
-
-This mechanic is the basis for the game's traversal and environmental challenges.
-
-## Puzzles and exploration
-
-Across **10 main levels**, you will encounter several interacting puzzle systems:
-
-- Colored buttons, door indicators, and moving platforms.
-- Pressure plates and movable cubes.
-- Levers, including mechanisms that need replacement handles.
-- Colored capsules that must be placed into the correct slots.
-- Access cards and other collectible items.
-- Obstacles that require maintaining momentum while changing dimensions.
-- Optional notes and audio logs that reveal the story and provide clues.
-
-The project also includes a level guide with video walkthroughs for players who become stuck.
-
-## Controls
-
-These are the **default bindings**. They can be changed in the game settings.
-
-| Input | Action |
+| Component | Responsibility |
 | --- | --- |
-| `W` / `A` / `S` / `D` | Move |
-| Mouse | Look around |
-| `Space` | Jump |
-| `E` | Interact / collect |
-| Left mouse button | Shoot / select a viewing side |
-| Right mouse button | Pick up or drop a movable object |
-| `Left Ctrl` | Switch dimensions |
-| `Tab` | Open inventory |
-| `F5` | Quick save |
-| `F9` | Quick load |
-| `Esc` | Pause |
+| [`Shoot`](Assets/Scripts/Shoot.cs) | Raycasts from the screen center to select an eligible wall/viewing side |
+| [`CameraSwitch`](Assets/Scripts/CameraSwitch.cs) | Tracks the selected side and whether dimensional switching is allowed; switches cameras and presentation state |
+| [`Controller`](Assets/Scripts/Controller.cs) | Rigidbody-based movement and camera control; constrains motion to the active 2D orientation |
+| [`Camera2D`](Assets/Scripts/Camera2D.cs) | Side-specific 2D camera configuration |
+| [`PlaneWallSwitch`](Assets/Scripts/PlaneWallSwitch.cs) / [`Cube2D`](Assets/Scripts/Cube2D.cs) | Rules and representations for surfaces encountered in different dimensions |
 
-## Other features
+In 3D, the player selects a **designated wall** with a raycast. This determines the 2D camera and movement plane. Switching changes the active cameras; the controller then maps input to the chosen 2D orientation. Collision and traversal logic use the selected side to decide when particular obstacles should block movement or be passable. The result is a gameplay mechanic based on **spatial representation**, not just a visual camera effect.
 
-- **Narrative investigation:** reconstruct events through collected notes and localized audio logs.
-- **Evidence-based conclusion:** the story includes an end-of-game choice connected to the mystery.
-- **English and Ukrainian localization:** interface text, narrative documents, and audio resources are organized by language.
-- **Saving and loading:** multiple save slots, autosave, quick save, and quick load.
-- **Player settings:** adjustable mouse sensitivity, audio volume, and customizable key bindings.
-- **In-game help:** instructional material and level-specific video guides.
+### Reusable puzzle and interaction systems
 
-## Technology
+Interactive mechanisms are separated into components under [`Assets/Scripts/Buttons/`](Assets/Scripts/Buttons/), including:
 
-- **Engine:** Unity **2022.3.7f1**
-- **Language:** C#
-- **Rendering:** Universal Render Pipeline (URP)
-- **Unity systems/packages used:** Cinemachine, Input System, Localization, TextMesh Pro, Timeline, and other packages listed in [`Packages/manifest.json`](Packages/manifest.json)
-- **Large media files:** Git LFS (`*.webm`)
+- Buttons and **door-indicator** logic for multi-step unlocking.
+- **Pressure plates** activated by physical objects, detected through physics queries.
+- **Levers** and moving/rotating platform controls.
+- **Fuse/capsule slots** that check the type or color of an inserted inventory item.
+- Special objects, access cards, and interactions that combine with dimensional traversal.
 
-## Opening the project
+This component-based design allows individual levels to assemble puzzles from reusable scripts rather than embedding all behavior in one level controller. The game includes **10 main levels** plus a menu scene, registered in [`EditorBuildSettings.asset`](ProjectSettings/EditorBuildSettings.asset).
 
-1. Install **Unity Hub** and **Unity Editor 2022.3.7f1**.
-2. Install **Git LFS** before cloning so the video assets are retrieved correctly.
-3. Clone the repository and download the LFS objects:
+### Inventory and save/load implementation
+
+[`ItemsInventory`](Assets/Scripts/Inventory/ItemsInventory.cs) uses **ScriptableObject** definitions for collectible items, including localized names, descriptions, and optional text/audio content. The inventory stores and displays collected objects, notes, and recordings; level interactions consume or inspect items where needed.
+
+[`SaveLoad`](Assets/Scripts/Static/SaveLoad.cs) uses Unity's **`JsonUtility`** to serialize custom save data. The [`Data`](Assets/Scripts/SaveLoad/Data.cs) model tracks information such as the active scene, player state, inventory, and interactive object states (including buttons, levers, and movable objects). Loading a save restores the scene and reapplies saved state after scene initialization. The project provides multiple manual save slots, **autosave**, and **quick save/load**. Settings and key bindings are stored separately.
+
+### Localization, UI, and presentation
+
+The project includes **English and Ukrainian localization** for the menu, instructions, inventory text, investigative notes, and audio resources. Language selection and player settings are handled by the menu and configuration scripts. The underlying implementation uses Unity Localization assets, including localized strings and audio references.
+
+The game's presentation is built with Unity's **Universal Render Pipeline**, with packages for TextMesh Pro, Timeline, Cinemachine, and other project dependencies declared in [`Packages/manifest.json`](Packages/manifest.json). Level-help videos are integrated through Unity's video playback system. The `.webm` assets are versioned using **Git LFS** through [`.gitattributes`](.gitattributes).
+
+## Story (spoiler-free)
+
+In 2034, Detective Franko investigates sabotage at the underground **Dnipro** research complex. A mysterious green **Artifact** is central to the facility's experiments. After exposure to a memory-erasing substance, the detective must navigate testing chambers and reconstruct the investigation from notes and audio logs. The story is presented through collectible evidence and culminates in a consequential decision.
+
+## Tech stack
+
+| Area | Technologies |
+| --- | --- |
+| Engine and language | Unity **2022.3.7f1**, C# |
+| Graphics | Universal Render Pipeline (URP) |
+| Core systems | Unity physics, cameras, scene management, ScriptableObjects |
+| UI/localization | Unity UI, TextMesh Pro, Unity Localization |
+| Additional packages | Cinemachine, Timeline, Input System (see package manifest) |
+| Asset versioning | Git LFS for `.webm` video files |
+
+## Open in Unity
+
+1. Install **Git LFS** and **Unity Hub** with **Unity Editor 2022.3.7f1**.
+2. Clone the repository and fetch LFS assets:
 
    ```bash
    git lfs install
@@ -87,30 +80,34 @@ These are the **default bindings**. They can be changed in the game settings.
    git lfs pull
    ```
 
-4. In Unity Hub, choose **Add project from disk** and select the cloned `CaseN473` directory (the one containing `Assets`, `Packages`, and `ProjectSettings`).
-5. Allow Unity to import dependencies and assets. Open `Assets/Scenes/Menu.unity` and press **Play**.
+3. In Unity Hub, add the cloned project folder (the directory containing `Assets`, `Packages`, and `ProjectSettings`).
+4. Let Unity import the project, then open `Assets/Scenes/Menu.unity` and press **Play**.
 
-The scenes for the menu and Levels 1–10 are listed in the project's build settings. To create a standalone build, open **File → Build Settings** in the Unity Editor, choose a supported target, and build the included scenes.
+The project uses the scene list in Unity's Build Settings. The `.webm` video files are Git LFS objects; without `git lfs pull`, a checkout may contain only small LFS pointer files instead of playable videos.
 
-**Note:** The `.webm` files are stored through Git LFS. If only tiny text pointer files are present instead of playable videos, run `git lfs pull` inside the repository.
+## Default controls
 
-## Repository structure
+`WASD` move · Mouse look · `Space` jump · `E` interact · Left click select 2D side · Right click pick up/drop object · `Left Ctrl` switch dimensions · `Tab` inventory · `F5` quick save · `F9` quick load · `Esc` pause. Bindings can be changed in the game settings.
+
+## Code map
 
 ```text
-CaseN473/
-├── Assets/
-│   ├── Scenes/             Menu and 10 main game levels
-│   ├── Scripts/            Player, dimension switching, puzzles, and UI
-│   ├── Resources/Items/    Collectible item definitions
-│   ├── Audios/             Sound effects and localized audio
-│   ├── localization/       English and Ukrainian text tables
-│   └── UI/Video/           Guide videos managed through Git LFS
-├── Packages/              Unity package dependencies
-├── ProjectSettings/       Unity project and build settings
-├── .gitattributes         Git LFS configuration
-└── .gitignore             Unity-generated file exclusions
+Assets/
+├── Scripts/
+│   ├── Controller.cs           Physics-based player movement
+│   ├── CameraSwitch.cs         3D/2D camera and state transitions
+│   ├── Shoot.cs                Wall selection using raycasts
+│   ├── Buttons/               Doors, plates, levers, movable platforms
+│   ├── Inventory/             ScriptableObject item and UI systems
+│   ├── SaveLoad/              Serialized state models and autosave
+│   ├── Static/                Save/load, input bindings, settings
+│   └── MainMenu/              Menu logic and options
+├── Scenes/                     Menu and 10 levels
+├── localization/              English and Ukrainian localization data
+├── Audios/                    Voice recordings and sound effects
+└── UI/Video/                  Walkthrough videos managed by Git LFS
+Packages/                      Unity package dependencies
+ProjectSettings/               Unity Editor and build configuration
 ```
 
-## Assets and attribution
-
-The repository includes Unity packages and third-party asset content, including a sci-fi modular environment pack. Their original licenses and attribution requirements remain applicable; review them before redistributing assets separately from this project.
+Third-party packages and environment assets are included in the repository; their respective licenses and redistribution conditions apply.
