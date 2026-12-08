@@ -2,7 +2,7 @@
 
 **Unity 2022.3 · C# · 3D/2D Perspective Switching · Puzzle Systems · Localization**
 
-**Case No. 473** (`CaseN473`) is a first-person puzzle and investigation game made in Unity. Its main engineering challenge is a custom mechanic that lets the player **switch between 3D exploration and side-dependent 2D movement**, changing how the environment can be traversed. The project combines this mechanic with reusable puzzle interactions, an inventory, serialized save data, and a bilingual narrative system.
+**Case No. 473** (`CaseN473`) is a first-person puzzle and investigation game made in Unity. Its main engineering challenge is a custom mechanic that lets the player **switch between 3D exploration and side-dependent 2D movement**, changing how the environment can be traversed. The project combines this mechanic with reusable puzzle interactions, an inventory, serialized save data, and a bilingual narrative system. Created in 2023
 
 ## Technical highlights
 
