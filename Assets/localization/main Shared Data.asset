@@ -1,0 +1,164 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: main Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: main
+  m_TableCollectionNameGuidString: 88797ca76bbafba90b587ad480fb951c
+  m_Entries:
+  - m_Id: 2298486128640
+    m_Key: menu.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6668716015616
+    m_Key: menu.continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6794566107136
+    m_Key: menu.newgame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6877349085184
+    m_Key: menu.options
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6926904786944
+    m_Key: menu.guide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7034979418112
+    m_Key: menu.exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36782317174784
+    m_Key: level.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36993978531840
+    m_Key: level.level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48435229294264320
+    m_Key: settings.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48435723047731200
+    m_Key: settings.sens
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48435963586871296
+    m_Key: settings.volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48436277736046592
+    m_Key: settings.up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48436495659499520
+    m_Key: settings.down
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48436526458273792
+    m_Key: settings.left
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48436548163796992
+    m_Key: settings.right
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48436568313233408
+    m_Key: settings.jump
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48436591751004160
+    m_Key: settings.interact
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48436620570066944
+    m_Key: settings.pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48436641101185024
+    m_Key: settings.D
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48436675137961984
+    m_Key: settings.shoot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48436709057298432
+    m_Key: settings.pick
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48436741831589888
+    m_Key: settings.inventory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48436768998096896
+    m_Key: settings.save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48436803991175168
+    m_Key: settings.load
+    m_Metadata:
+      m_Items: []
+  - m_Id: 48436833967865856
+    m_Key: settings.instruction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67603019775279104
+    m_Key: saves.header
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67604460841664512
+    m_Key: saves.cell
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67605061843484672
+    m_Key: saves.auto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67605146882998272
+    m_Key: saves.fast
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67605496918638592
+    m_Key: guide.head
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67605656230887424
+    m_Key: guide.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67605851907751936
+    m_Key: guide.end
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67610262985965568
+    m_Key: settings.language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67610717178757120
+    m_Key: settings.loc
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 7011367549919559728
+  references:
+    version: 2
+    RefIds:
+    - rid: 7011367549919559728
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1774917173019

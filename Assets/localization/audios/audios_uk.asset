@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97269afb30aa84742ae3f3342603618a, type: 3}
+  m_Name: audios_uk
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: uk
+  m_SharedData: {fileID: 11400000, guid: c3553bba44db25cb4b9b3de5f80a3a75, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10715594752
+    m_Localized: 7c071b55b406667d0915f07e520a3f2b
+    m_Metadata:
+      m_Items: []
+  - m_Id: 99274129408
+    m_Localized: a11f62241a288ff889c8d28904dab19e
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114814025728
+    m_Localized: 85f30cc9beb4667d3925dd3258a88971
+    m_Metadata:
+      m_Items: []
+  - m_Id: 129930297344
+    m_Localized: 1dd4f3a8e6673ef6b8cf766a0a688757
+    m_Metadata:
+      m_Items: []
+  - m_Id: 147986776064
+    m_Localized: b1c195508da4d7178956168e233bd995
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164269064192
+    m_Localized: ed5c9e49116795f078b93fce8c1a3485
+    m_Metadata:
+      m_Items: []
+  - m_Id: 182208102400
+    m_Localized: b285e528f8f537645adda26394772237
+    m_Metadata:
+      m_Items: []
+  - m_Id: 184028430336
+    m_Localized: 27d2f984cbdf4ba4b85d411a47112ae7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 218321059840
+    m_Localized: 606edc307de4e9fd4b7693fb5e7d1cfd
+    m_Metadata:
+      m_Items: []
+  - m_Id: 242190843904
+    m_Localized: 4f9ca1c64089a98869dd2851b85af5a3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 259202940928
+    m_Localized: d5e90b087fc66bcda947bdfd711ef681
+    m_Metadata:
+      m_Items: []
+  - m_Id: 295869546496
+    m_Localized: 136d92c1790d7937b950ce778653ce01
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

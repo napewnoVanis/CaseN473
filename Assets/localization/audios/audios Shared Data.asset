@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: audios Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: audios
+  m_TableCollectionNameGuidString: c3553bba44db25cb4b9b3de5f80a3a75
+  m_Entries:
+  - m_Id: 10715594752
+    m_Key: audio1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 99274129408
+    m_Key: audio2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 114814025728
+    m_Key: audio3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 129930297344
+    m_Key: audio4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 147986776064
+    m_Key: audio5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 164269064192
+    m_Key: audio6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 182208102400
+    m_Key: audio7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 184028430336
+    m_Key: audio8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 218321059840
+    m_Key: audio9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 242190843904
+    m_Key: audio10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 259202940928
+    m_Key: audio10_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 295869546496
+    m_Key: audio10_2
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items:
+    - rid: 1181946515474350085
+  m_KeyGenerator:
+    rid: 1181946515474350084
+  references:
+    version: 2
+    RefIds:
+    - rid: 1181946515474350084
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1791130749823
+    - rid: 1181946515474350085
+      type: {class: AssetTypeMetadata, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        - m_KeyId: 10715594752
+          m_TableCodes:
+          - en
+          - uk
+        - m_KeyId: 295869546496
+          m_TableCodes:
+          - en
+          - uk
+        - m_KeyId: 259202940928
+          m_TableCodes:
+          - en
+          - uk
+        - m_KeyId: 242190843904
+          m_TableCodes:
+          - en
+          - uk
+        - m_KeyId: 218321059840
+          m_TableCodes:
+          - en
+          - uk
+        - m_KeyId: 184028430336
+          m_TableCodes:
+          - en
+          - uk
+        - m_KeyId: 182208102400
+          m_TableCodes:
+          - en
+          - uk
+        - m_KeyId: 164269064192
+          m_TableCodes:
+          - en
+          - uk
+        - m_KeyId: 147986776064
+          m_TableCodes:
+          - en
+          - uk
+        - m_KeyId: 129930297344
+          m_TableCodes:
+          - en
+          - uk
+        - m_KeyId: 114814025728
+          m_TableCodes:
+          - en
+          - uk
+        - m_KeyId: 99274129408
+          m_TableCodes:
+          - en
+          - uk
+        m_TypeString: UnityEngine.AudioClip, UnityEngine.AudioModule, Version=0.0.0.0,
+          Culture=neutral, PublicKeyToken=null

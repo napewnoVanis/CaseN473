@@ -1,0 +1,235 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 8ef5ea0c3d9ab49aa89e2b5013074dc5, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 1181946515474350083
+  m_TableData:
+  - m_Id: 228743905280
+    m_Localized: Instruction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 552573534208
+    m_Localized: Return to the game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 867041476608
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 902974078976
+    m_Localized: Save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 927036801024
+    m_Localized: Load
+    m_Metadata:
+      m_Items: []
+  - m_Id: 948528414720
+    m_Localized: Main menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4038618972160
+    m_Localized: Changing the dimension is possible
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2738321817600
+    m_Localized: Enter the save name...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4381817896960
+    m_Localized: Changing the dimension is NOT possible
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4601851084800
+    m_Localized: '[{use}] - Interact'
+    m_Metadata:
+      m_Items:
+      - rid: 1181946515474350083
+  - m_Id: 4905757769728
+    m_Localized: Audio logs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4863340773376
+    m_Localized: Notes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4831073992704
+    m_Localized: Items
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5617489215488
+    m_Localized: Use
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5595288764416
+    m_Localized: Read
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5832514404352
+    m_Localized: Return
+    m_Metadata:
+      m_Items: []
+  - m_Id: 328910452752384
+    m_Localized: Change of the dimension
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329007311814656
+    m_Localized: 'Dimension shifting is the core mechanic used to navigate obstacles.
+      To shift dimensions, you must first select the side the camera will face. To
+      select a side, aim at a yellow wall and shoot it using the {shoot} key; selected
+      walls are highlighted in green. Press the {switch} key to shift dimensions.
+      An indicator in the top-left corner shows whether a dimension shift is possible.
+      In 2D space, movement is restricted to left and right (with the exception of
+      top-down views).
+
+      In 2D space, you can pass through black blocks, platforms,
+      and obstacles with a blue face, provided the camera is facing that blue face.
+      Red walls become solid blocks, platforms, or obstacles in 2D space when the
+      camera is facing them.'
+    m_Metadata:
+      m_Items:
+      - rid: 1181946515474350083
+  - m_Id: 329938317279232
+    m_Localized: Inventory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 330177799454720
+    m_Localized: 'To pick up an item, approach it and aim your view at it. A prompt
+      will appear if the item can be collected. Press {use} to pick up the item.
+      Press {inventory} to open your inventory. In the inventory, you can view and
+      use your items. Items fall into three categories: usable items, notes, and
+      audio logs. You can find one audio log and one note on each level. Look for
+      them if you want to find out: What is this complex? How did you get here? Who
+      works here? What do you need to do?'
+    m_Metadata:
+      m_Items:
+      - rid: 1181946515474350083
+  - m_Id: 331449650839552
+    m_Localized: Buttons
+    m_Metadata:
+      m_Items: []
+  - m_Id: 331688403206144
+    m_Localized: 'Buttons are used to open red doors.
+
+      Indicators are located
+      near the red doors; to open a door, you must activate all its indicators. To
+      activate an indicator, you need to find, reach, and press the button of the
+      corresponding color using the {use} key; the button will then stop glowing,
+      while the indicator will light up. The buttons look like rectangular prisms
+      of various sizes and colors.
+
+      Also, note that if blue faces are not close
+      to walls, switching from the 2D to the 3D dimension will push you in the direction
+      of the blue face.'
+    m_Metadata:
+      m_Items:
+      - rid: 1181946515474350083
+  - m_Id: 332003672260608
+    m_Localized: Move buttons
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332139316051968
+    m_Localized: Unlike standard buttons, these do not open doors and can be pressed
+      multiple times. Pressing them moves a platform. To locate the platform, keep
+      an eye on the objects in the room. The movement occurs in several stages; once
+      the final stage is reached, the platform reverses direction. Find the stage
+      that allows you to reach your goal. Press the buttons using the {use} key.
+    m_Metadata:
+      m_Items:
+      - rid: 1181946515474350083
+  - m_Id: 332504845451264
+    m_Localized: Pressure plates and cubes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332602195247104
+    m_Localized: 'Pressure plates open the white door. To open the white door, activate
+      all the indicators next to it. To activate an indicator, find the corresponding
+      pressure plate and stand in its center or place an object on it.
+
+      The
+      cube is one of the objects the player can move using the weapon. To pick up
+      or drop the cube, press the {pick} key.'
+    m_Metadata:
+      m_Items:
+      - rid: 1181946515474350083
+  - m_Id: 332826351435776
+    m_Localized: Lever
+    m_Metadata:
+      m_Items: []
+  - m_Id: 333218745352192
+    m_Localized: 'Levers move or rotate an object in two stages. To raise or lower
+      a lever, press the {use} key.
+
+      Some levers may lack a handle; in that
+      case, find the handle and add it to your inventory. Then, return to the lever,
+      aim at it, and repair it using the item from your inventory.'
+    m_Metadata:
+      m_Items:
+      - rid: 1181946515474350083
+  - m_Id: 333611122491392
+    m_Localized: Black grid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 333752961269760
+    m_Localized: You need to break the black grid. To break the black grid, you must
+      fly into it without losing speed. To avoid losing speed, do not hit any objects;
+      instead, switch dimensions and sides while flying.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 333929247866880
+    m_Localized: Capsules
+    m_Metadata:
+      m_Items: []
+  - m_Id: 334048147996672
+    m_Localized: 'The capsules open the green door. To open the green door, you must
+      correctly place capsules of various colors into the black slots. Look for the
+      placement sequence within the level. To place a capsule in a slot, you need
+      to find it and add it to your inventory; then, return to the slot, target it,
+      and use the capsule from your inventory. Capsules can also be retrieved from
+      the slots.
+
+      The capsules look like multicolored ellipsoids.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359335745224704
+    m_Localized: '[{use}] - Contact the surface'
+    m_Metadata:
+      m_Items:
+      - rid: 1181946515474350083
+  - m_Id: 359234842853376
+    m_Localized: '[{use}] - Collect'
+    m_Metadata:
+      m_Items:
+      - rid: 1181946515474350083
+  - m_Id: 359317114126336
+    m_Localized: '[{pick}] - Drop'
+    m_Metadata:
+      m_Items:
+      - rid: 1181946515474350083
+  - m_Id: 359181097041920
+    m_Localized: '[{pick}] - Pick up'
+    m_Metadata:
+      m_Items:
+      - rid: 1181946515474350083
+  references:
+    version: 2
+    RefIds:
+    - rid: 1181946515474350083
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 0000f3fb3a2b01000000f335142e010000007339ab2d0100000073824b2c01000000b3fb7f2e01000000f3880f2f01000000b35dac460100000033e1b84601000000f308cc4601000000735fd04601000000b3732f040000

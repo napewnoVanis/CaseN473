@@ -1,0 +1,300 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Items Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: Items
+  m_TableCollectionNameGuidString: c0337ff95eee21208849fe569d46ce48
+  m_Entries:
+  - m_Id: 7901216768
+    m_Key: audio1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 156543156224
+    m_Key: audio1.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 188570861568
+    m_Key: audio1.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 305185095680
+    m_Key: audio2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 336139059200
+    m_Key: audio2.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 367332098048
+    m_Key: audio2.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 399271723008
+    m_Key: audio3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425830055936
+    m_Key: audio3.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 449674674176
+    m_Key: audio3.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 471900291072
+    m_Key: audio4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 498123079680
+    m_Key: audio4.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 527269298176
+    m_Key: audio4.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 715316723712
+    m_Key: audio5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 781381206016
+    m_Key: audio5.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 806689636352
+    m_Key: audio5.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 837450661888
+    m_Key: audio6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883520897024
+    m_Key: audio6.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 933856739328
+    m_Key: audio6.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 984955944960
+    m_Key: audio7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1015855382528
+    m_Key: audio7.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1040673079296
+    m_Key: audio7.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1084436447232
+    m_Key: audio8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1119383388160
+    m_Key: audio8.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1163008344064
+    m_Key: audio8.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1225918709760
+    m_Key: audio9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1260882427904
+    m_Key: audio9.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1290238361600
+    m_Key: audio9.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1316733779968
+    m_Key: audio10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1344697204736
+    m_Key: audio10.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1397482520576
+    m_Key: audio10.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2276562501632
+    m_Key: fuseb.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2407579975680
+    m_Key: fuse.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2437078515712
+    m_Key: fuseg.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2501318475776
+    m_Key: fuser.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2553671778304
+    m_Key: fusey.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2643153059840
+    m_Key: lever.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2674471927808
+    m_Key: lever.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2694885605376
+    m_Key: card.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2723834691584
+    m_Key: card.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3097421348864
+    m_Key: note1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3140622680064
+    m_Key: note1.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3179562598400
+    m_Key: note1.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3210730471424
+    m_Key: note2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3233178386432
+    m_Key: note2.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3255752130560
+    m_Key: note2.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3276794953728
+    m_Key: note3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3304909373440
+    m_Key: note3.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3484001959936
+    m_Key: note3.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3510778396672
+    m_Key: note4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3541052882944
+    m_Key: note4.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3568802398208
+    m_Key: note4.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3598514847744
+    m_Key: note5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3625219981312
+    m_Key: note5.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3651992223744
+    m_Key: note5.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3672267489280
+    m_Key: note6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3696661561344
+    m_Key: note6.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3728689266688
+    m_Key: note7.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3786012819456
+    m_Key: note7.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3878144901120
+    m_Key: note7.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3897505808384
+    m_Key: note8.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3955391397888
+    m_Key: note8.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3984680222720
+    m_Key: note8.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4005794349056
+    m_Key: note9.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4050262360064
+    m_Key: note9.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4078360002560
+    m_Key: note10.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4100933746688
+    m_Key: note10.desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4137235447808
+    m_Key: note10.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 267289772621824
+    m_Key: note6.text
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1181946493558063131
+  references:
+    version: 2
+    RefIds:
+    - rid: 1181946493558063131
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1791055627934

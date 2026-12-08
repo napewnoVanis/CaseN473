@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - New tag
+  - Nt
+  - Walls
+  - WR
+  - WL
+  - WF
+  - WB
+  - WT
+  - Gun
+  - ButtonDoor
+  - Lever
+  - Button
+  - WallFB
+  - WallRL
+  - Pink
+  - end
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Gun
+  - Water
+  - UI
+  - 2D
+  - PickUp
+  - Ground
+  - Walls
+  - Player2D
+  - Inventory
+  - Buttons
+  - ButtonsDeactivated
+  - Player
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

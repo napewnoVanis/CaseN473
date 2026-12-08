@@ -1,0 +1,414 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Items_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: c0337ff95eee21208849fe569d46ce48, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 7901216768
+    m_Localized: REMEMBER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 156543156224
+    m_Localized: Entry from 10.12.2034, 5:33
+    m_Metadata:
+      m_Items: []
+  - m_Id: 188570861568
+    m_Localized: "December 10, 2034, 5:33 AM \u2013 Detective Franko\nI\u2019ve reached
+      the Artifact (a green cube). I\u2019m increasingly forgetting what I need to
+      do, so I\u2019ll write down all the important information here:\n1 \u2013 I
+      am in an underground research complex where an act of sabotage took place.
+      I was injected with a memory-wiping agent. I need to contact the surface and
+      escape the complex, but all communications are being jammed.\n2 \u2013 I am
+      currently in the room with the Artifact, weapon in hand. This artifact will
+      help me contact the surface; to do that, I need to reach the communications
+      room.\n3 \u2013 To reach the communications room, I have to get through all
+      the testing chambers. There are... I\u2019ve forgotten how many...\n4 \u2013
+      In the communications room, I need to contact the police and report that the
+      person who caused the sabotage is a company employee whose surname is... oh
+      no... I\u2019ve forgotten... So, while making my way through the chambers,
+      I also need to find all the information on the employees to identify the traitor.
+      THIS IS CRUCIAL, but I can't remember why..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 367332098048
+    m_Localized: "February 1, 2034 \u2013 Detective Franko\nToday, I am beginning
+      my investigation at the \"Dnipro\" underground research complex regarding Case
+      No. 473. The complex has asked us to identify any traitors; they believe there
+      is someone among their staff who may be working for the criminal organization
+      known as \"The Enemies.\" It is my job to find this person. Today, I met with
+      Chief Doctor Shevchenko, who informed me that \"The Enemies\" are desperate
+      to acquire one of their research subjects\u2014an artifact (a green cube)\u2014as
+      well as the weapon used to control it."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 305185095680
+    m_Localized: "Case \u2116473"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 336139059200
+    m_Localized: Entry from 01.02.2034
+    m_Metadata:
+      m_Items: []
+  - m_Id: 399271723008
+    m_Localized: About Ostapchuk the Security Guard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425830055936
+    m_Localized: Entry from 27.02.2034
+    m_Metadata:
+      m_Items: []
+  - m_Id: 449674674176
+    m_Localized: "February 27, 2034 \u2013 Detective Franko\nRegarding the security
+      guard Ostapchuk\nOstap Ostapovych Ostapchuk is a security guard. Born in 1989,
+      he is currently 45 years old. He has been working here for 10 years. His colleagues
+      consider him very punctual. He has financial problems. The \"enemies,\" on
+      the other hand, have substantial financial means. I will continue to keep an
+      eye on him."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 471900291072
+    m_Localized: About the deputy chief doctor Kalynenko
+    m_Metadata:
+      m_Items: []
+  - m_Id: 498123079680
+    m_Localized: Entry from 10.05.2034
+    m_Metadata:
+      m_Items: []
+  - m_Id: 527269298176
+    m_Localized: "May 10, 2034 \u2013 Detective Franko\nRegarding Deputy Chief Doctor
+      Kalynenko\nSofiia Serhiivna Kalynenko is the Deputy Chief Doctor. Born in 2007,
+      she is currently 27 years old. At the age of 25, she created Prototype No.
+      65\u2014a weapon capable of controlling the Artifact. That achievement earned
+      her her current position. Colleagues describe her as a kind, empathetic, and
+      deeply humane person. Her views on humanity often diverge from those of her
+      colleagues. I am not well-versed in the matter of the enemy's stance on humane
+      treatment; I need to look into this, because if the enemy positions itself
+      as a humane organization, that could provide a motive for Kalynenko to defect.
+      I will continue to monitor her."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 715316723712
+    m_Localized: About Dr. Shchur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 781381206016
+    m_Localized: Entry from 23.09.2034
+    m_Metadata:
+      m_Items: []
+  - m_Id: 806689636352
+    m_Localized: "September 23, 2034 \u2013 Detective Franko\nRegarding Dr. Shchur\nTaras
+      Fedorovych Shchur is a research scientist. Born in 1960, he is now 84 years
+      old. He is one of the original staff members and currently the oldest employee.
+      He has repeatedly been offered the position of chief physician but refuses,
+      saying that research is his life. And it is true\u2014almost every time I see
+      him, he is working. His colleagues hold him in high regard. I see no point
+      in continuing to monitor him, as he has no motive."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 837450661888
+    m_Localized: About the head doctor Shevchenko
+    m_Metadata:
+      m_Items: []
+  - m_Id: 883520897024
+    m_Localized: Entry from 10.03.2034
+    m_Metadata:
+      m_Items: []
+  - m_Id: 933856739328
+    m_Localized: "March 10, 2034 \u2013 Detective Franko\nRegarding Chief Doctor
+      Shevchenko\nOleksii Fedorovych Shevchenko is the chief doctor. Born in 1995,
+      he is currently 39 years old. He was the first to discover and study the Artifact,
+      an achievement that led to his promotion to chief doctor. Colleagues describe
+      him as a very impatient and irritable person. He was the one who initiated
+      the investigation, but there is a problem. Yesterday, while checking his phone,
+      I found several numbers belonging to \"enemies.\" This is highly suspicious;
+      I will continue to monitor him."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 984955944960
+    m_Localized: About Dr. Luzhyn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1015855382528
+    m_Localized: Entry from 12.08.2034
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1040673079296
+    m_Localized: "August 12, 2034 \u2013 Detective Franko\nRegarding Dr. Luzhyn\nNazar
+      Olehovych Luzhyn is a research scientist. Born in 2000, he is currently 33
+      years old. He was hired following a standard interview; Shevchenko reported
+      being very impressed by Nazar's abilities. Colleagues describe him as an inconspicuous,
+      quiet individual. According to them, he always aspired to be more than just
+      an ordinary researcher, yet his abilities are considered mediocre. It is possible
+      that \"enemies\" have offered him a more attractive position. I will continue
+      to keep him under surveillance."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1084436447232
+    m_Localized: "Entry \u21168"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1119383388160
+    m_Localized: Part of the experiment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1163008344064
+    m_Localized: The red sun sinks into the warm embrace of the green forest. The
+      sky towers above us, tinged with the blue glow of infinity. Yellow flowers
+      scatter along the path, as if following the footsteps of the spring wind.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1225918709760
+    m_Localized: About Test Subject No. 535
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1260882427904
+    m_Localized: Entry from 19.07.2034
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1290238361600
+    m_Localized: "July 19, 2034 \u2013 Detective Franko\nRegarding Test Subject \u2116535\nTest
+      Subject \u2116535 was serving a five-year prison sentence but agreed to participate
+      in a special program as a test subject for one year, which would reduce his
+      sentence by a year. I haven't had the chance to speak with Test Subject #535,
+      but his potential motive is clear to me: freedom. Perhaps he was promised his
+      freedom in exchange for carrying out an act of sabotage\u2014but when could
+      he have met with the enemies? I will continue to monitor him."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1316733779968
+    m_Localized: My plan (LUZHYN IS A TRAITOR!)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1344697204736
+    m_Localized: Entry from 10.12.2034, 4:57
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1397482520576
+    m_Localized: "December 10, 2034, 4:57 AM \u2013 Detective Franko\nDr. Luzhyn
+      - he\u2019s a traitor; how did I not figure that out sooner? I\u2019m in the
+      comms room right now, but I can\u2019t contact the surface because the signal
+      is being jammed; the only thing that might help is the Artifact. I need to
+      find the Artifact and come back here to contact the surface, report Luzhin,
+      and get out of here. Luzhin injected me with a memory eraser, and I\u2019m
+      already starting to forget things. I hope I make it to the surface before I
+      forget that Luzhin is a traitor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2276562501632
+    m_Localized: Blue capsule
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2407579975680
+    m_Localized: Find a slot for this capsule.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2437078515712
+    m_Localized: Green capsule
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2501318475776
+    m_Localized: Red capsule
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2553671778304
+    m_Localized: Yellow capsule
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2643153059840
+    m_Localized: Lever handle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2674471927808
+    m_Localized: Can fix the lever
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2694885605376
+    m_Localized: Yellow access card
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2723834691584
+    m_Localized: Opens the yellow door
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3097421348864
+    m_Localized: Photo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3140622680064
+    m_Localized: Labeled "communications room"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3179562598400
+    m_Localized: Communications room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3233178386432
+    m_Localized: Short description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3255752130560
+    m_Localized: The artifact is a mysterious object discovered by Dr. Shevchenko
+      in the Dnieper River. It is shaped like a cube with an edge length of 10 cm.
+      Its surface features a vivid, intense green color that creates the impression
+      that the cube's interior is radiating its own light. The material from which
+      the cube is made remains unknown, as its structure bears no resemblance to
+      any materials currently known to science and technology. Upon approaching the
+      artifact, one senses warmth and a slight vibration, lending it a distinct energetic
+      quality. Its properties are still under investigation. According to Dr. Shchur,
+      the artifact possesses significant explosive potential. Dr. Shchur also discovered
+      that the artifact's emissions block signal jamming.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3210730471424
+    m_Localized: Artifact
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3276794953728
+    m_Localized: Letter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3304909373440
+    m_Localized: To Dr. Shevchenko from Security Guard Ostapchuk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3484001959936
+    m_Localized: 'November 16, 2034
+
+      Dr. Shevchenko
+
+      Thank you! Thanks
+      to my salary increase, I was able to resolve my financial problems.
+
+      Sincerely,
+
+      Ostap
+      Ostapchuk'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3510778396672
+    m_Localized: "Prototype \u211665"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3541052882944
+    m_Localized: Description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3568802398208
+    m_Localized: 'Prototype No. 65 is a weapon and tool created by Dr. Kalynenko.
+      This device demonstrates yet another property of the Artifact: dimensional
+      shifting. This capability is so intriguing that dedicated testing chambers
+      were constructed to study it further. As of December 1, 2034, despite a year
+      of research, the property is considered to have been explored to only 20% of
+      its potential. It resembles a blue parallelepiped and is used in conjunction
+      with "ProjectD" eyewear.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3598514847744
+    m_Localized: Campaign leaflet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3625219981312
+    m_Localized: '"Enemy" Organization'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3651992223744
+    m_Localized: Join the "enemies" and gain true freedom!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3672267489280
+    m_Localized: Hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3696661561344
+    m_Localized: Likely done by the previous test subject.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3728689266688
+    m_Localized: Record
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3786012819456
+    m_Localized: "From Dr. Shevchenko\u2019s Diary"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3878144901120
+    m_Localized: "October 20, 2034 \u2013 While checking my contacts today, I found
+      several numbers that definitely belonged to the enemies. I often leave my phone
+      at my workstation, so I don\u2019t know when they appeared there, but now I
+      am even more convinced that there is a traitor among the staff. I have already
+      reported this to the detective."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3897505808384
+    m_Localized: Report
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3955391397888
+    m_Localized: Regarding test subject No. 535
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3984680222720
+    m_Localized: 'Report
+
+      August 20, 2034
+
+      Dr. Shevchenko
+
+      I report
+      that throughout the entire time Subject #535 has been in the complex, he has
+      not been allowed out of the room except for experiments.
+
+      Ostapchuk Ostap'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4005794349056
+    m_Localized: Plan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4050262360064
+    m_Localized: "Plan\n1) At 4:27 \u2013 jam all communications, lock the doors\n2)
+      At 4:30 \u2013 trigger the alarm\n3) After that, wipe the detective's memory\n4)
+      At 6:00 \u2013 search for the artifact\n5) After that, leave the complex\nIF
+      YOU SEE ANYONE \u2013 SHOW NO MERCY!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4078360002560
+    m_Localized: Ad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4100933746688
+    m_Localized: Glasses "ProjectD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4137235447808
+    m_Localized: 'Buy "ProjectD" glasses today at a 20% discount and in the color
+      of your choice. Connect them to yourself and use their new feature: "Inventory."
+      "Inventory" can display all the items currently in your pockets or in a pre-connected
+      backpack.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 267289772621824
+    m_Localized: 'i->8
+
+      -----------
+
+      i+=2+2*2'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

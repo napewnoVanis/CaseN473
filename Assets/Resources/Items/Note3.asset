@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f86aca5bdf360f4b8936374b81c7008, type: 3}
+  m_Name: Note3
+  m_EditorClassIdentifier: 
+  sprite: {fileID: 21300000, guid: 1fe684b3cfc72a842a8e1d3b177b8aea, type: 3}
+  itemname:
+    m_TableReference:
+      m_TableCollectionName: GUID:c0337ff95eee21208849fe569d46ce48
+    m_TableEntryReference:
+      m_KeyId: 3276794953728
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  description:
+    m_TableReference:
+      m_TableCollectionName: GUID:c0337ff95eee21208849fe569d46ce48
+    m_TableEntryReference:
+      m_KeyId: 3304909373440
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  type: 2
+  audio: {fileID: 0}
+  spriteview: {fileID: 0}
+  Text:
+    m_TableReference:
+      m_TableCollectionName: GUID:c0337ff95eee21208849fe569d46ce48
+    m_TableEntryReference:
+      m_KeyId: 3484001959936
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  useItemType: 0
+  color: 0
+  references:
+    version: 2
+    RefIds: []

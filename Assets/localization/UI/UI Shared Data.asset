@@ -1,0 +1,172 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: UI Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: UI
+  m_TableCollectionNameGuidString: 8ef5ea0c3d9ab49aa89e2b5013074dc5
+  m_Entries:
+  - m_Id: 228743905280
+    m_Key: instruction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 552573534208
+    m_Key: backttg
+    m_Metadata:
+      m_Items: []
+  - m_Id: 867041476608
+    m_Key: pause.continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 902974078976
+    m_Key: pause.save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 927036801024
+    m_Key: pause.load
+    m_Metadata:
+      m_Items: []
+  - m_Id: 948528414720
+    m_Key: pause.menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2738321817600
+    m_Key: pause.enter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4038618972160
+    m_Key: indicator.can
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4381817896960
+    m_Key: indicator.cant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4601851084800
+    m_Key: hint.interact
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4831073992704
+    m_Key: inventory.items
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4863340773376
+    m_Key: inventory.notes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4905757769728
+    m_Key: inventory.audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5595288764416
+    m_Key: inventory.read
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5617489215488
+    m_Key: inventory.use
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5832514404352
+    m_Key: inventory.back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 328910452752384
+    m_Key: instruction.dimchange.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329007311814656
+    m_Key: instruction.dimchange.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 329938317279232
+    m_Key: insrtruction.inventory.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 330177799454720
+    m_Key: insrtruction.inventory.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 331449650839552
+    m_Key: instruction.buttons.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 331688403206144
+    m_Key: instruction.buttons.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332003672260608
+    m_Key: instruction.movebut.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332139316051968
+    m_Key: instruction.movebut.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332504845451264
+    m_Key: instruction.pressure.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332602195247104
+    m_Key: instruction.pressure.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 332826351435776
+    m_Key: instruction.lever.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 333218745352192
+    m_Key: instruction.lever.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 333611122491392
+    m_Key: instruction.grid.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 333752961269760
+    m_Key: instruction.grid.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 333929247866880
+    m_Key: instruction.capsule.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 334048147996672
+    m_Key: instruction.capsule.text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359181097041920
+    m_Key: hint.pickup
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359234842853376
+    m_Key: hint.collect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359317114126336
+    m_Key: hint.drop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 359335745224704
+    m_Key: hint.contact
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1181946493558063116
+  references:
+    version: 2
+    RefIds:
+    - rid: 1181946493558063116
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1791041644543
